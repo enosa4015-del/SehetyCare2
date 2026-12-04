@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#001A33" />
+  <meta name="description" content="صحتي كير Sehety Care — شريكك الموثوق في الرعاية الصحية المنزلية: أجهزة ومستلزمات طبية أصلية، أسعار عادلة، توصيل سريع، وخصوصية تامة." />
+  <title>Sehety Care</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#003B73',
+              navyDark: '#002850',
+              deep: '#001A33',
+              teal: '#00A8B5',
+              tealLight: '#E6F7F8',
+              green: '#6BBF47',
+              greenLight: '#F0F9EC',
+              ice: '#F4F9FC',
+            }
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            jakarta: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 40px -10px rgba(0, 59, 115, 0.08)',
+            'glow-teal': '0 12px 30px -6px rgba(0, 168, 181, 0.35)',
+            'deep': '0 30px 80px -20px rgba(0, 26, 51, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif; background-color: #F4F9FC; color: #0F172A; overflow-x: hidden; overflow-x: clip; }
+    html[dir="ltr"] body { font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif; }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #F4F9FC; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #00A8B5; }
+
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    .animate-float { animation: floatSlow 6s ease-in-out infinite; }
+    .animate-float-delayed { animation: floatSlow 6s ease-in-out infinite; animation-delay: 1.6s; }
+
+    @keyframes auroraDrift {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      33% { transform: translate3d(40px, -30px, 0) scale(1.08); }
+      66% { transform: translate3d(-30px, 25px, 0) scale(0.96); }
+    }
+    .aurora { animation: auroraDrift 18s ease-in-out infinite; }
+    .aurora-2 { animation-duration: 22s; animation-delay: -4s; }
+    .aurora-3 { animation-duration: 26s; animation-delay: -8s; }
+
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .marquee-track { animation: marquee 46s linear infinite; }
+
+    .hero-grid {
+      background-image: linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 54px 54px;
+      -webkit-mask-image: radial-gradient(ellipse at center, #000 0%, transparent 72%);
+      mask-image: radial-gradient(ellipse at center, #000 0%, transparent 72%);
+    }
+
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+    section[id], footer[id] { scroll-margin-top: 6.5rem; }
+
+    .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+
+    .text-balance { text-wrap: balance; }
+
+    #qrcode-container img, #qrcode-container canvas { margin: 0 auto; border-radius: 12px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body class="antialiased bg-brand-ice selection:bg-brand-teal selection:text-white">
+
+  <div id="scroll-progress" class="fixed top-0 inset-x-0 h-1 z-[70] bg-gradient-to-r from-brand-teal via-brand-green to-brand-teal origin-left" style="transform: scaleX(0);"></div>
+
+  <div class="bg-brand-deep text-white text-[11px] sm:text-xs font-bold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[36px] py-2 flex items-center justify-center sm:justify-between gap-3">
+      <p class="flex items-center gap-2 text-center">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-teal flex-shrink-0"></i>
+        <span data-i18n="announce">توصيل سريع لباب المنزل • منتجات أصلية 100%</span>
+      </p>
+      <a href="tel:+201028100880" class="hidden sm:flex items-center gap-2 text-white/90 hover:text-brand-teal transition-colors">
+        <i data-lucide="phone-call" class="w-3.5 h-3.5 text-brand-green"></i>
+        <span dir="ltr">+20 102 810 0880</span>
+      </a>
+    </div>
+  </div>
+
+  <header id="main-navbar" class="sticky top-3 sm:top-4 z-40 px-3 sm:px-6 lg:px-8 transition-all duration-300">
+    <div id="navbar-pill" class="max-w-7xl mx-auto rounded-3xl lg:rounded-full backdrop-blur-xl bg-white/80 border border-white/90 shadow-[0_12px_36px_-8px_rgba(0,59,115,0.14)] px-4 sm:px-7 transition-all duration-300">
+      <div id="navbar-inner" class="flex items-center justify-between h-[74px] transition-all duration-300">
+
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="Sehety Care">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+              <path d="M60 25C47 8 15 10 15 38C15 62 38 78 52 89C54 86 55 83 55 83C39 71 23 57 23 39C23 21 44 19 58 32L60 34V25Z" fill="#003B73"/>
+              <path d="M60 25C73 8 105 10 105 38C105 55 94 69 83 79C80 76 80 73 80 73C90 64 97 52 97 39C97 21 76 19 62 32L60 34V25Z" fill="#00A8B5"/>
+              <circle cx="52" cy="40" r="6.5" fill="#00A8B5"/>
+              <path d="M35 39C43 44 48 53 47 68C47 74 44 79 44 79C54 71 59 58 63 48C67 39 74 34 74 34C64 36 57 42 52 50C47 43 41 39 35 39Z" fill="#003B73"/>
+              <rect x="75" y="45" width="7" height="22" rx="2" fill="#00A8B5"/>
+              <rect x="67.5" y="52.5" width="22" height="7" rx="2" fill="#00A8B5"/>
+              <path d="M33 93C46 95 57 90 67 83C74 78 81 78 81 82C81 86 71 91 64 93C73 91 86 84 94 75C98 71 102 74 99 80C93 92 75 106 58 106C46 106 37 99 33 93Z" fill="#00A8B5"/>
+            </svg>
+          </div>
+          <div class="flex flex-col leading-tight">
+            <div class="flex items-baseline gap-1 font-jakarta font-extrabold text-lg sm:text-xl tracking-tight">
+              <span class="text-brand-teal">Care</span>
+              <span class="text-brand-navy">Sehety</span>
+            </div>
+            <span class="text-xs sm:text-sm font-bold text-brand-navy/85 -mt-0.5">صحتي كير</span>
+          </div>
+        </a>
+
+        <nav class="hidden xl:flex items-center gap-1.5 font-bold text-slate-700 text-sm bg-brand-ice/80 px-2.5 py-1.5 rounded-full border border-slate-200/60 whitespace-nowrap">
+          <a href="#home" class="px-4 py-1.5 rounded-full hover:bg-white hover:text-brand-teal transition-all" data-i18n="navHome">الرئيسية</a>
+          <a href="#pillars" class="px-4 py-1.5 rounded-full hover:bg-white hover:text-brand-teal transition-all" data-i18n="navPillars">لماذا صحتي كير؟</a>
+          <a href="#menu" class="px-4 py-1.5 rounded-full hover:bg-white hover:text-brand-teal transition-all flex items-center gap-1.5">
+            <span data-i18n="navMenu">قائمة المنتجات</span>
+            <span class="px-2 py-0.5 text-[10px] font-extrabold bg-brand-green/15 text-brand-green rounded-full">Live</span>
+          </a>
+          <a href="#qr-hub" class="px-4 py-1.5 rounded-full hover:bg-white hover:text-brand-teal transition-all" data-i18n="navQr">بوابة QR</a>
+          <a href="#footer" class="px-4 py-1.5 rounded-full hover:bg-white hover:text-brand-teal transition-all" data-i18n="navContact">تواصل معنا</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <button id="lang-toggle" onclick="toggleLanguage()" class="px-3.5 py-2 rounded-full border border-slate-200 bg-white hover:bg-brand-ice text-brand-navy font-bold text-xs sm:text-sm transition-all flex items-center gap-1.5 shadow-sm" title="Switch Language" aria-label="Switch Language">
+            <i data-lucide="globe" class="w-4 h-4 text-brand-teal"></i>
+            <span id="lang-label">EN</span>
+          </button>
+
+          <button onclick="toggleCartDrawer()" class="relative p-2.5 rounded-full bg-brand-ice hover:bg-brand-tealLight text-brand-navy transition-all border border-slate-200/80" aria-label="سلة الطلبات">
+            <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+            <span id="cart-badge" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-brand-green text-white text-[11px] font-extrabold flex items-center justify-center shadow-sm">0</span>
+          </button>
+
+          <a href="#qr-hub" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-brand-navy to-brand-teal text-white font-bold text-sm shadow-glow-teal hover:opacity-95 transition-all transform hover:-translate-y-0.5">
+            <i data-lucide="qr-code" class="w-4 h-4"></i>
+            <span data-i18n="navQrBtn">كود QR</span>
+          </a>
+
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-full text-brand-navy hover:bg-brand-ice" aria-label="القائمة" aria-expanded="false">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden xl:hidden border-t border-slate-100 pt-3 pb-5 space-y-2">
+        <a href="#home" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-bold text-slate-700 hover:bg-brand-ice hover:text-brand-teal" data-i18n="navHome">الرئيسية</a>
+        <a href="#pillars" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-bold text-slate-700 hover:bg-brand-ice hover:text-brand-teal" data-i18n="navPillars">لماذا صحتي كير؟</a>
+        <a href="#menu" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-bold text-slate-700 hover:bg-brand-ice hover:text-brand-teal" data-i18n="navMenu">قائمة المنتجات</a>
+        <a href="#qr-hub" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-bold text-slate-700 hover:bg-brand-ice hover:text-brand-teal" data-i18n="navQr">بوابة QR</a>
+        <a href="#footer" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-2xl font-bold text-slate-700 hover:bg-brand-ice hover:text-brand-teal" data-i18n="navContact">تواصل معنا</a>
+        <a href="https://wa.me/201028100880" target="_blank" rel="noopener noreferrer" class="mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-brand-green text-white font-bold text-sm">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span data-i18n="footerWa">تواصل عبر واتساب</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="relative overflow-hidden bg-brand-deep text-white">
+    <div class="pointer-events-none absolute inset-0">
+      <div class="aurora absolute -top-44 -left-40 h-[40rem] w-[40rem] rounded-full bg-brand-teal/30 blur-[130px]"></div>
+      <div class="aurora aurora-2 absolute top-1/4 -right-52 h-[44rem] w-[44rem] rounded-full bg-brand-green/20 blur-[140px]"></div>
+      <div class="aurora aurora-3 absolute -bottom-56 left-1/3 h-[42rem] w-[42rem] rounded-full bg-[#1E5AFF]/20 blur-[150px]"></div>
+      <div class="hero-grid absolute inset-0"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-24 sm:pt-20 lg:pt-24 lg:pb-32">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-10 items-center">
+
+        <div class="lg:col-span-7 text-center lg:text-start">
+          <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs sm:text-sm font-bold backdrop-blur">
+            <span class="h-2 w-2 rounded-full bg-brand-green animate-pulse"></span>
+            <span data-i18n="heroBadge">ثقة .. رعاية .. حياة أفضل</span>
+          </span>
+
+          <h1 class="mt-6 text-3xl sm:text-4xl lg:text-[40px] font-black tracking-tight text-balance pb-1" style="line-height:1.35;">
+            <span data-i18n="heroTitle1">أكثر من مجرد متجر...</span>
+            <span class="mt-2 block pb-2 bg-gradient-to-r from-brand-teal via-[#63E6EC] to-brand-green bg-clip-text text-transparent" data-i18n="heroTitle2">شريكك الموثوق في الرعاية الصحية</span>
+          </h1>
+
+          <p class="mt-6 max-w-2xl mx-auto lg:mx-0 text-base sm:text-lg text-white/70 leading-relaxed font-medium" data-i18n="heroDesc">
+            نوفّر لك ولعائلتك مستلزمات وأجهزة طبية أصلية 100%، مع استشارات واضحة دون أي ضغط، وتوصيل سريع يحترم خصوصية المرضى ومقدمي الرعاية.
+          </p>
+
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+            <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-brand-teal to-[#00C2D1] text-white font-extrabold text-base shadow-glow-teal hover:opacity-95 transition-all flex items-center justify-center gap-2.5 group">
+              <i data-lucide="layout-grid" class="w-5 h-5 group-hover:rotate-12 transition-transform"></i>
+              <span data-i18n="heroCtaMenu">تصفّح قائمة المنتجات</span>
+            </a>
+            <a href="#qr-hub" class="w-full sm:w-auto px-8 py-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 text-white font-extrabold text-base transition-all flex items-center justify-center gap-2.5 backdrop-blur">
+              <i data-lucide="qr-code" class="w-5 h-5 text-brand-teal"></i>
+              <span data-i18n="heroCtaQr">امسح كود QR للوصول السريع</span>
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0 pt-6 border-t border-white/10">
+            <div>
+              <p class="font-jakarta text-2xl sm:text-3xl font-extrabold text-white" data-i18n="stat1Value">100%</p>
+              <p class="mt-1 text-[11px] sm:text-xs font-bold text-white/60" data-i18n="stat1Label">منتجات أصلية</p>
+            </div>
+            <div class="border-x border-white/10 px-4">
+              <p class="font-jakarta text-2xl sm:text-3xl font-extrabold text-brand-teal" data-i18n="stat2Value">8+</p>
+              <p class="mt-1 text-[11px] sm:text-xs font-bold text-white/60" data-i18n="stat2Label">أجهزة ومستلزمات</p>
+            </div>
+            <div>
+              <p class="font-jakarta text-2xl sm:text-3xl font-extrabold text-white" data-i18n="stat3Value">24/7</p>
+              <p class="mt-1 text-[11px] sm:text-xs font-bold text-white/60" data-i18n="stat3Label">دعم ومتابعة</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="relative mx-auto w-full max-w-sm">
+            <div class="absolute -inset-6 rounded-[3rem] bg-gradient-to-br from-brand-teal/30 via-transparent to-brand-green/20 blur-2xl pointer-events-none"></div>
+
+            <div class="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white p-6 sm:p-7 text-slate-900 shadow-deep animate-float">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-10 h-10 rounded-xl bg-brand-ice flex items-center justify-center">
+                    <svg viewBox="0 0 120 120" fill="none" class="w-7 h-7">
+                      <path d="M60 25C47 8 15 10 15 38C15 62 38 78 52 89C54 86 55 83 55 83C39 71 23 57 23 39C23 21 44 19 58 32L60 34V25Z" fill="#003B73"/>
+                      <path d="M60 25C73 8 105 10 105 38C105 55 94 69 83 79C80 76 80 73 80 73C90 64 97 52 97 39C97 21 76 19 62 32L60 34V25Z" fill="#00A8B5"/>
+                      <circle cx="52" cy="40" r="6.5" fill="#00A8B5"/>
+                      <path d="M35 39C43 44 48 53 47 68C47 74 44 79 44 79C54 71 59 58 63 48C67 39 74 34 74 34C64 36 57 42 52 50C47 43 41 39 35 39Z" fill="#003B73"/>
+                      <rect x="75" y="45" width="7" height="22" rx="2" fill="#00A8B5"/>
+                      <rect x="67.5" y="52.5" width="22" height="7" rx="2" fill="#00A8B5"/>
+                      <path d="M33 93C46 95 57 90 67 83C74 78 81 78 81 82C81 86 71 91 64 93C73 91 86 84 94 75C98 71 102 74 99 80C93 92 75 106 58 106C46 106 37 99 33 93Z" fill="#00A8B5"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-jakarta font-extrabold text-brand-navy text-sm">Sehety <span class="text-brand-teal">Care</span></p>
+                    <p class="text-[11px] text-slate-400 font-semibold" data-i18n="cardSub">بطاقة الرعاية الرقمية</p>
+                  </div>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-brand-greenLight text-brand-green text-[11px] font-extrabold" data-i18n="certBadge">شريك موثوق</span>
+              </div>
+
+              <div class="mt-6 rounded-2xl border border-slate-200/60 bg-brand-ice p-5">
+                <div class="flex items-center justify-between gap-4">
+                  <div>
+                    <span class="block text-[11px] font-bold text-brand-teal mb-1" data-i18n="featuredTag">باقة العناية المنزلية المتكاملة</span>
+                    <h2 class="text-base sm:text-lg font-extrabold text-brand-navy mb-2" data-i18n="featuredTitle">أجهزة قياس دقيقة + متابعة مجانية</h2>
+                    <p class="text-xs text-slate-500 leading-relaxed" data-i18n="featuredDesc">توصيل سريع لباب المنزل مع شرح طريقة الاستخدام خطوة بخطوة.</p>
+                  </div>
+                  <div class="w-14 h-14 rounded-2xl bg-white text-brand-teal shadow-md flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="heart-pulse" class="w-8 h-8"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-4 mb-10 flex items-center justify-between gap-3 rounded-2xl border border-slate-100 bg-white p-3.5 shadow-sm">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-xl bg-brand-navy text-white flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="qr-code" class="w-6 h-6 text-brand-teal"></i>
+                  </div>
+                  <div>
+                    <p class="text-xs font-extrabold text-brand-navy" data-i18n="miniQrTitle">امسح للوصول الفوري للقائمة</p>
+                    <p class="text-[11px] text-slate-500" data-i18n="miniQrSub">تصفح الأسعار واطلب عبر واتساب</p>
+                  </div>
+                </div>
+                <a href="#qr-hub" class="px-3 py-2 rounded-xl bg-brand-teal text-white text-[11px] font-bold hover:bg-brand-navy transition-colors flex-shrink-0" data-i18n="miniQrBtn">افتح QR</a>
+              </div>
+
+              <svg viewBox="0 0 400 70" fill="none" xmlns="http://www.w3.org/2000/svg" class="absolute bottom-0 left-0 w-full h-12 pointer-events-none" preserveAspectRatio="none">
+                <path d="M0 35C90 5 180 65 290 30C340 14 380 22 400 28V70H0V35Z" fill="#00A8B5" fill-opacity="0.22"/>
+                <path d="M0 45C110 70 210 15 320 42C360 52 385 45 400 40V70H0V45Z" fill="#6BBF47" fill-opacity="0.3"/>
+                <path d="M0 52C120 30 240 72 400 32V70H0V52Z" fill="#003B73"/>
+              </svg>
+            </div>
+
+            <div class="hidden sm:flex items-center gap-2.5 bg-white px-4 py-3 rounded-2xl shadow-xl border border-white/70 absolute -top-5 -right-6 animate-float-delayed">
+              <div class="w-9 h-9 rounded-xl bg-brand-tealLight text-brand-teal flex items-center justify-center">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs font-extrabold text-brand-navy" data-i18n="floatBadge1Title">خصوصية وكرامة تامة</p>
+                <p class="text-[10px] text-slate-400 font-semibold" data-i18n="floatBadge1Sub">تغليف آمن وسري للمرضى</p>
+              </div>
+            </div>
+
+            <div class="hidden sm:flex items-center gap-2.5 bg-white px-4 py-3 rounded-2xl shadow-xl border border-white/70 absolute -bottom-5 -left-6 animate-float">
+              <div class="w-9 h-9 rounded-xl bg-brand-greenLight text-brand-green flex items-center justify-center">
+                <i data-lucide="truck" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="text-xs font-extrabold text-brand-navy" data-i18n="floatBadge2Title">توصيل سريع وموثوق</p>
+                <p class="text-[10px] text-slate-400 font-semibold" data-i18n="floatBadge2Sub">إلى باب منزلك أينما كنت</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-0 inset-x-0 leading-none pointer-events-none">
+      <svg class="w-full h-10 sm:h-16" viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C360,90 1080,-10 1440,45 L1440,80 L0,80 Z" fill="#FFFFFF"/>
+      </svg>
+    </div>
+  </section>
+
+  <section aria-label="قيم صحتي كير" class="relative bg-white border-b border-slate-100 py-5">
+    <div class="marquee overflow-hidden">
+      <div class="marquee-track flex w-max items-center gap-10 pr-10">
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="badge-check" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker1">منتجات أصلية معتمدة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="scale" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker2">أسعار عادلة وشفافة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="shield-check" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker3">خصوصية وكرامة تامة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="truck" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker4">توصيل سريع</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="headset" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker5">دعم بعد الشراء</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="lightbulb" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker6">استشارة واضحة دون أي ضغط</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="package" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker7">تغليف يحافظ على الخصوصية</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="heart-handshake" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker8">متابعة مجانية بعد الشراء</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="wallet" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker9">الدفع عند الاستلام</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="award" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker10">ضمان الأصالة والجودة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="clock" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker11">خدمة عملاء يومياً 9ص–12م</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="map-pin" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker12">توصيل لجميع المحافظات</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="rotate-ccw" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker13">استبدال واسترجاع سهل</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="stethoscope" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker14">فريق رعاية متخصص</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="calendar-check" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker15">ضمان استرجاع 14 يوم</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap"><i data-lucide="message-circle" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker16">دعم واتساب مباشر</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="badge-check" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker1">منتجات أصلية معتمدة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="scale" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker2">أسعار عادلة وشفافة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="shield-check" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker3">خصوصية وكرامة تامة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="truck" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker4">توصيل سريع</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="headset" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker5">دعم بعد الشراء</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="lightbulb" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker6">استشارة واضحة دون أي ضغط</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="package" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker7">تغليف يحافظ على الخصوصية</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="heart-handshake" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker8">متابعة مجانية بعد الشراء</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="wallet" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker9">الدفع عند الاستلام</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="award" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker10">ضمان الأصالة والجودة</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="clock" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker11">خدمة عملاء يومياً 9ص–12م</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="map-pin" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker12">توصيل لجميع المحافظات</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="rotate-ccw" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker13">استبدال واسترجاع سهل</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="stethoscope" class="w-4 h-4 text-brand-navy"></i><span data-i18n="ticker14">فريق رعاية متخصص</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="calendar-check" class="w-4 h-4 text-brand-teal"></i><span data-i18n="ticker15">ضمان استرجاع 14 يوم</span></span>
+        <span class="flex items-center gap-2 text-sm font-bold text-slate-600 whitespace-nowrap" aria-hidden="true"><i data-lucide="message-circle" class="w-4 h-4 text-brand-green"></i><span data-i18n="ticker16">دعم واتساب مباشر</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="pillars" class="relative py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-brand-tealLight text-brand-teal text-xs font-extrabold mb-3" data-i18n="pillarsTag">قيمنا والتزامنا تجاهك</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-brand-navy text-balance" data-i18n="pillarsTitle">لماذا يثق بنا المرضى ومقدمو الرعاية؟</h2>
+        <p class="mt-3 text-slate-500 font-medium" data-i18n="pillarsSub">ست قيم أساسية نلتزم بها في كل طلب، من أول استشارة حتى ما بعد التوصيل.</p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <article class="reveal group relative overflow-hidden rounded-[2rem] bg-brand-deep p-7 sm:p-9 text-white md:col-span-2">
+          <div class="pointer-events-none absolute -top-24 -left-20 h-72 w-72 rounded-full bg-brand-teal/25 blur-3xl"></div>
+          <div class="pointer-events-none absolute -bottom-24 right-0 h-64 w-64 rounded-full bg-brand-green/20 blur-3xl"></div>
+          <div class="relative z-10 flex flex-col justify-between gap-8 h-full">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[11px] font-extrabold text-brand-teal">
+                  <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                  <span data-i18n="pillarsTag">قيمنا والتزامنا تجاهك</span>
+                </span>
+                <h3 class="mt-4 text-2xl sm:text-3xl font-black leading-tight" data-i18n="p5Title">احترام خصوصية المرضى ومقدمي الرعاية وكرامتهم</h3>
+                <p class="mt-3 text-sm sm:text-base text-white/70 leading-relaxed max-w-lg" data-i18n="p5Desc">تعامل إنساني راقٍ وتغليف يحافظ على الخصوصية</p>
+              </div>
+              <div class="hidden sm:flex h-16 w-16 rounded-2xl bg-white/10 border border-white/15 text-brand-teal items-center justify-center flex-shrink-0">
+                <i data-lucide="shield-check" class="w-8 h-8"></i>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <span class="flex items-center gap-2 rounded-xl bg-white/10 border border-white/10 px-3 py-2 text-[11px] sm:text-xs font-bold"><i data-lucide="lock" class="w-3.5 h-3.5 text-brand-teal"></i><span data-i18n="ticker3">خصوصية وكرامة تامة</span></span>
+              <span class="flex items-center gap-2 rounded-xl bg-white/10 border border-white/10 px-3 py-2 text-[11px] sm:text-xs font-bold"><i data-lucide="package" class="w-3.5 h-3.5 text-brand-green"></i><span data-i18n="ticker4">توصيل سريع</span></span>
+              <span class="flex items-center gap-2 rounded-xl bg-white/10 border border-white/10 px-3 py-2 text-[11px] sm:text-xs font-bold"><i data-lucide="heart-handshake" class="w-3.5 h-3.5 text-brand-teal"></i><span data-i18n="ticker5">دعم بعد الشراء</span></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="reveal group rounded-[1.75rem] border border-slate-100 bg-brand-ice/60 p-6 hover:bg-white hover:border-brand-teal/40 hover:shadow-soft transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-brand-tealLight text-brand-navy group-hover:bg-brand-navy group-hover:text-white flex items-center justify-center mb-4 transition-colors">
+            <i data-lucide="badge-check" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-extrabold text-brand-navy text-base leading-snug" data-i18n="p1">منتجات أصلية فقط</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-500 leading-relaxed" data-i18n="p1Desc">أجهزة ومستلزمات من موردين معتمدين مع ضمان الأصالة.</p>
+        </article>
+
+        <article class="reveal group rounded-[1.75rem] border border-slate-100 bg-brand-ice/60 p-6 hover:bg-white hover:border-brand-teal/40 hover:shadow-soft transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-brand-tealLight text-brand-teal group-hover:bg-brand-teal group-hover:text-white flex items-center justify-center mb-4 transition-colors">
+            <i data-lucide="lightbulb" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-extrabold text-brand-navy text-base leading-snug" data-i18n="p2">نصائح واضحة دون ضغط</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-500 leading-relaxed" data-i18n="p2Desc">نساعدك على الاختيار المناسب بهدوء وشفافية تامة.</p>
+        </article>
+
+        <article class="reveal group rounded-[1.75rem] border border-slate-100 bg-brand-ice/60 p-6 hover:bg-white hover:border-brand-teal/40 hover:shadow-soft transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-brand-tealLight text-brand-navy group-hover:bg-brand-navy group-hover:text-white flex items-center justify-center mb-4 transition-colors">
+            <i data-lucide="truck" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-extrabold text-brand-navy text-base leading-snug" data-i18n="p3">توصيل سريع</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-500 leading-relaxed" data-i18n="p3Desc">تصلك مستلزماتك إلى باب المنزل بأمان وفي الوقت المناسب.</p>
+        </article>
+
+        <article class="reveal group rounded-[1.75rem] border border-slate-100 bg-brand-ice/60 p-6 hover:bg-white hover:border-brand-teal/40 hover:shadow-soft transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-brand-tealLight text-brand-teal group-hover:bg-brand-teal group-hover:text-white flex items-center justify-center mb-4 transition-colors">
+            <i data-lucide="scale" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-extrabold text-brand-navy text-base leading-snug" data-i18n="p4">أسعار عادلة وشفافة</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-500 leading-relaxed" data-i18n="p4Desc">أسعار واضحة بدون مفاجآت أو رسوم خفية.</p>
+        </article>
+
+        <article class="reveal group rounded-[1.75rem] border border-slate-100 bg-brand-ice/60 p-6 hover:bg-white hover:border-brand-teal/40 hover:shadow-soft transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-brand-tealLight text-brand-navy group-hover:bg-brand-navy group-hover:text-white flex items-center justify-center mb-4 transition-colors">
+            <i data-lucide="headset" class="w-7 h-7"></i>
+          </div>
+          <h3 class="font-extrabold text-brand-navy text-base leading-snug" data-i18n="p6">دعم بعد الشراء</h3>
+          <p class="mt-2 text-xs sm:text-sm text-slate-500 leading-relaxed" data-i18n="p6Desc">فريقنا معك للإجابة عن استفساراتك بعد استلام طلبك.</p>
+        </article>
+
+        <a href="https://wa.me/201028100880" target="_blank" rel="noopener noreferrer" class="reveal group md:col-span-2 relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-brand-teal to-brand-green p-6 sm:p-7 text-white flex items-center justify-between gap-4 shadow-glow-teal">
+          <div class="pointer-events-none absolute -top-16 -left-10 h-48 w-48 rounded-full bg-white/20 blur-2xl"></div>
+          <div class="relative z-10">
+            <p class="text-lg sm:text-xl font-black leading-tight" data-i18n="ctaTitle">تحتاج مساعدة في اختيار الجهاز المناسب؟</p>
+            <p class="mt-1.5 text-sm text-white/85 font-medium" data-i18n="ctaDesc">فريق الرعاية جاهز للرد على استفساراتك دون أي ضغط.</p>
+          </div>
+          <span class="relative z-10 flex-shrink-0 inline-flex items-center gap-2 rounded-2xl bg-white px-4 py-3 text-sm font-extrabold text-brand-navy shadow-md group-hover:-translate-y-0.5 transition-transform">
+            <i data-lucide="message-circle" class="w-4 h-4 text-brand-green"></i>
+            <span data-i18n="footerWa">تواصل عبر واتساب</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="relative py-20 sm:py-24 bg-brand-ice">
+    <div class="pointer-events-none absolute inset-x-0 top-0 h-64 bg-gradient-to-b from-white to-transparent"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white text-brand-teal text-xs font-extrabold shadow-sm mb-3">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span data-i18n="menuTag">القائمة الطبية الذكية</span>
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-black text-brand-navy text-balance" data-i18n="menuTitle">قائمة المنتجات والرعاية</h2>
+          <p class="text-slate-600 mt-2 font-medium max-w-xl" data-i18n="menuSubtitle">اختر مستلزماتك الطبية بأسعار عادلة وشفافة، وأضفها لطلبك مباشرة.</p>
+        </div>
+
+        <div class="relative w-full md:w-80">
+          <input id="menu-search" type="text" oninput="renderProducts()" placeholder="ابحث عن جهاز ضغط، سكر، كمامات..." class="w-full pl-4 pr-11 py-3.5 rounded-2xl bg-white border border-slate-200 focus:border-brand-teal focus:ring-2 focus:ring-brand-teal/20 outline-none text-sm font-semibold text-slate-700 shadow-sm transition-all" aria-label="بحث المنتجات" />
+          <i data-lucide="search" class="w-5 h-5 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2"></i>
+        </div>
+      </div>
+
+      <div id="category-tabs" class="flex items-center gap-2.5 overflow-x-auto pb-4 mb-8 no-scrollbar">
+        <button onclick="setCategory('all')" data-cat="all" class="cat-btn active px-5 py-2.5 rounded-full font-bold text-sm whitespace-nowrap bg-brand-navy text-white shadow-sm transition-all" data-i18n="catAll">الكل</button>
+        <button onclick="setCategory('devices')" data-cat="devices" class="cat-btn px-5 py-2.5 rounded-full font-bold text-sm whitespace-nowrap bg-white text-slate-600 hover:bg-brand-tealLight hover:text-brand-navy border border-slate-200/70 transition-all" data-i18n="catDevices">أجهزة القياس المنزلية</button>
+        <button onclick="setCategory('elderly')" data-cat="elderly" class="cat-btn px-5 py-2.5 rounded-full font-bold text-sm whitespace-nowrap bg-white text-slate-600 hover:bg-brand-tealLight hover:text-brand-navy border border-slate-200/70 transition-all" data-i18n="catElderly">رعاية كبار السن والمرضى</button>
+        <button onclick="setCategory('respiratory')" data-cat="respiratory" class="cat-btn px-5 py-2.5 rounded-full font-bold text-sm whitespace-nowrap bg-white text-slate-600 hover:bg-brand-tealLight hover:text-brand-navy border border-slate-200/70 transition-all" data-i18n="catResp">العناية التنفسية</button>
+        <button onclick="setCategory('firstaid')" data-cat="firstaid" class="cat-btn px-5 py-2.5 rounded-full font-bold text-sm whitespace-nowrap bg-white text-slate-600 hover:bg-brand-tealLight hover:text-brand-navy border border-slate-200/70 transition-all" data-i18n="catFirstAid">الإسعافات والعناية اليومية</button>
+      </div>
+
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <section id="qr-hub" class="relative py-20 sm:py-24 bg-white overflow-hidden">
+    <div class="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-brand-teal/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-brand-green/10 blur-3xl"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal relative overflow-hidden rounded-[2.5rem] border border-brand-teal/20 bg-gradient-to-br from-[#F4F9FC] via-white to-[#E6F7F8] p-5 sm:p-12 lg:p-16 shadow-soft">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-navy text-white text-xs font-extrabold">
+              <i data-lucide="smartphone" class="w-4 h-4 text-brand-teal"></i>
+              <span data-i18n="qrTag">تجربة رقمية متكاملة</span>
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl font-black text-brand-navy leading-tight text-balance" data-i18n="qrTitle">امسح كود QR للوصول الفوري لقائمة صحتي كير</h2>
+
+            <p class="text-slate-600 text-base sm:text-lg leading-relaxed font-medium" data-i18n="qrDesc">صمّمنا لك بوابة QR ذكية تتيح لك مشاركة القائمة الطبية مع أفراد عائلتك، أو التواصل المباشر مع الصيدلي المختص، أو حفظ بيانات صحتي كير على هاتفك في ثوانٍ.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+              <button onclick="switchQrMode('menu')" id="qr-tab-menu" class="qr-mode-btn active p-4 rounded-2xl border-2 border-brand-teal bg-white text-right shadow-sm transition-all">
+                <div class="flex items-center gap-2.5 font-extrabold text-brand-navy text-sm">
+                  <i data-lucide="book-open" class="w-5 h-5 text-brand-teal"></i>
+                  <span data-i18n="qrModeMenu">قائمة المنتجات</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-1" data-i18n="qrModeMenuSub">فتح المنيو الرقمي مباشرة</p>
+              </button>
+
+              <button onclick="switchQrMode('whatsapp')" id="qr-tab-whatsapp" class="qr-mode-btn p-4 rounded-2xl border-2 border-transparent bg-white/70 hover:bg-white text-right transition-all">
+                <div class="flex items-center gap-2.5 font-extrabold text-brand-navy text-sm">
+                  <i data-lucide="message-circle" class="w-5 h-5 text-brand-green"></i>
+                  <span data-i18n="qrModeWa">استشارة واتساب</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-1" data-i18n="qrModeWaSub">تحدث مع مختص رعاية</p>
+              </button>
+
+              <button onclick="switchQrMode('vcard')" id="qr-tab-vcard" class="qr-mode-btn p-4 rounded-2xl border-2 border-transparent bg-white/70 hover:bg-white text-right transition-all">
+                <div class="flex items-center gap-2.5 font-extrabold text-brand-navy text-sm">
+                  <i data-lucide="contact" class="w-5 h-5 text-brand-navy"></i>
+                  <span data-i18n="qrModeCard">حفظ جهة الاتصال</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-1" data-i18n="qrModeCardSub">إضافة صحتي كير لهاتفك</p>
+              </button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button onclick="downloadQrPng()" class="px-6 py-3.5 rounded-2xl bg-brand-navy hover:bg-brand-navyDark text-white font-bold text-sm flex items-center gap-2 shadow-md transition-all">
+                <i data-lucide="download" class="w-4 h-4 text-brand-teal"></i>
+                <span data-i18n="qrDownload">تحميل كود QR كصورة</span>
+              </button>
+              <button onclick="copyShareLink()" class="px-6 py-3.5 rounded-2xl bg-white hover:bg-brand-tealLight text-brand-navy border border-slate-200 font-bold text-sm flex items-center gap-2 transition-all">
+                <i data-lucide="copy" class="w-4 h-4 text-brand-teal"></i>
+                <span data-i18n="qrCopy">نسخ رابط القائمة</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="w-full max-w-[300px] sm:max-w-[320px] bg-slate-900 rounded-[3rem] p-3.5 shadow-2xl border-4 border-slate-800 relative">
+              <div class="w-28 h-5 bg-slate-900 rounded-b-2xl mx-auto absolute top-3 left-1/2 -translate-x-1/2 z-20"></div>
+
+              <div class="bg-white rounded-[2.3rem] pt-10 pb-6 px-4 sm:px-5 text-center relative overflow-hidden">
+                <div class="flex flex-col items-center mb-4">
+                  <div class="w-12 h-12 mb-1">
+                    <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                      <path d="M60 25C47 8 15 10 15 38C15 62 38 78 52 89C54 86 55 83 55 83C39 71 23 57 23 39C23 21 44 19 58 32L60 34V25Z" fill="#003B73"/>
+                      <path d="M60 25C73 8 105 10 105 38C105 55 94 69 83 79C80 76 80 73 80 73C90 64 97 52 97 39C97 21 76 19 62 32L60 34V25Z" fill="#00A8B5"/>
+                      <circle cx="52" cy="40" r="6.5" fill="#00A8B5"/>
+                      <path d="M35 39C43 44 48 53 47 68C47 74 44 79 44 79C54 71 59 58 63 48C67 39 74 34 74 34C64 36 57 42 52 50C47 43 41 39 35 39Z" fill="#003B73"/>
+                      <rect x="75" y="45" width="7" height="22" rx="2" fill="#00A8B5"/>
+                      <rect x="67.5" y="52.5" width="22" height="7" rx="2" fill="#00A8B5"/>
+                      <path d="M33 93C46 95 57 90 67 83C74 78 81 78 81 82C81 86 71 91 64 93C73 91 86 84 94 75C98 71 102 74 99 80C93 92 75 106 58 106C46 106 37 99 33 93Z" fill="#00A8B5"/>
+                    </svg>
+                  </div>
+                  <div class="font-jakarta font-extrabold text-base text-brand-navy">Sehety <span class="text-brand-teal">Care</span></div>
+                  <span class="text-[11px] font-bold text-slate-400">صحتي كير</span>
+                </div>
+
+                <div class="p-4 rounded-3xl bg-brand-ice border-2 border-dashed border-brand-teal/50 inline-block mb-3">
+                  <div id="qrcode-container" class="w-[176px] h-[176px] flex items-center justify-center bg-white p-2 rounded-2xl shadow-sm"></div>
+                </div>
+
+                <p id="qr-caption" class="text-xs font-extrabold text-brand-navy mb-4" data-i18n="qrCaptionMenu">امسح الكود لفتح قائمة المنتجات</p>
+
+                <svg class="w-full h-10 -mx-4 sm:-mx-5 -mb-6 block" viewBox="0 0 300 40" preserveAspectRatio="none">
+                  <path d="M0,12 C90,38 200,0 300,20 L300,40 L0,40 Z" fill="#6BBF47" opacity="0.85"/>
+                  <path d="M0,22 C110,5 210,38 300,12 L300,40 L0,40 Z" fill="#00A8B5" opacity="0.9"/>
+                  <path d="M0,28 C120,42 220,14 300,28 L300,40 L0,40 Z" fill="#003B73"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative py-16 sm:py-20 bg-brand-ice">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal relative overflow-hidden rounded-[2.5rem] bg-brand-deep px-6 py-12 sm:p-16 text-white text-center">
+        <div class="pointer-events-none absolute -top-24 -left-16 h-72 w-72 rounded-full bg-brand-teal/30 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -right-16 h-72 w-72 rounded-full bg-brand-green/20 blur-3xl"></div>
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <span class="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3.5 py-1 text-[11px] font-extrabold text-brand-teal">
+            <i data-lucide="heart-handshake" class="w-3.5 h-3.5"></i>
+            <span data-i18n="bandTag">رعاية تبدأ بمكالمة</span>
+          </span>
+          <h2 class="mt-4 text-3xl sm:text-4xl font-black leading-tight text-balance" data-i18n="bandTitle">جاهزون لخدمتك وخدمة عائلتك</h2>
+          <p class="mt-3 text-white/70 font-medium leading-relaxed" data-i18n="bandDesc">اطلب عبر واتساب أو اتصل بنا، وسنساعدك في اختيار المستلزمات المناسبة بأسعار عادلة وخصوصية تامة.</p>
+          <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a href="https://wa.me/201028100880" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-brand-green hover:bg-brand-green/90 text-white font-extrabold text-sm shadow-lg transition-all">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span data-i18n="footerWa">تواصل عبر واتساب</span>
+            </a>
+            <a href="tel:+201028100880" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 text-white font-extrabold text-sm transition-all backdrop-blur">
+              <i data-lucide="phone-call" class="w-5 h-5 text-brand-teal"></i>
+              <span data-i18n="bandCall">اتصل بنا الآن</span>
+            </a>
+          </div>
+          <p class="mt-5 text-xs font-bold text-white/50" data-i18n="footerHours">متاحون يومياً من 9 صباحاً حتى 12 منتصف الليل</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer" class="relative overflow-hidden bg-brand-deep text-white pt-16 pb-10">
+    <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-teal/60 to-transparent"></div>
+    <div class="pointer-events-none absolute -top-32 right-1/4 h-72 w-72 rounded-full bg-brand-teal/10 blur-3xl"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 bg-white rounded-2xl p-1.5 flex-shrink-0">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <path d="M60 25C47 8 15 10 15 38C15 62 38 78 52 89C54 86 55 83 55 83C39 71 23 57 23 39C23 21 44 19 58 32L60 34V25Z" fill="#003B73"/>
+                <path d="M60 25C73 8 105 10 105 38C105 55 94 69 83 79C80 76 80 73 80 73C90 64 97 52 97 39C97 21 76 19 62 32L60 34V25Z" fill="#00A8B5"/>
+                <circle cx="52" cy="40" r="6.5" fill="#00A8B5"/>
+                <path d="M35 39C43 44 48 53 47 68C47 74 44 79 44 79C54 71 59 58 63 48C67 39 74 34 74 34C64 36 57 42 52 50C47 43 41 39 35 39Z" fill="#003B73"/>
+                <rect x="75" y="45" width="7" height="22" rx="2" fill="#00A8B5"/>
+                <rect x="67.5" y="52.5" width="22" height="7" rx="2" fill="#00A8B5"/>
+                <path d="M33 93C46 95 57 90 67 83C74 78 81 78 81 82C81 86 71 91 64 93C73 91 86 84 94 75C98 71 102 74 99 80C93 92 75 106 58 106C46 106 37 99 33 93Z" fill="#00A8B5"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-jakarta font-extrabold text-xl">Sehety <span class="text-brand-teal">Care</span></h3>
+              <p class="text-xs text-white/75 font-bold">صحتي كير • Your Health, Our Care</p>
+            </div>
+          </div>
+          <p class="text-sm text-white/70 leading-relaxed max-w-md" data-i18n="footerAbout">أكثر من مجرد متجر... شريكك الموثوق في الرعاية الصحية المنزلية، نلتزم بالمنتجات الأصلية، الأسعار العادلة، واحترام خصوصية كل مريض.</p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-white/5 border border-white/10 px-3 py-1.5 text-[11px] font-bold text-white/80"><i data-lucide="badge-check" class="w-3.5 h-3.5 text-brand-green"></i><span data-i18n="ticker1">منتجات أصلية معتمدة</span></span>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-white/5 border border-white/10 px-3 py-1.5 text-[11px] font-bold text-white/80"><i data-lucide="truck" class="w-3.5 h-3.5 text-brand-teal"></i><span data-i18n="ticker4">توصيل سريع</span></span>
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="font-extrabold text-brand-teal text-base" data-i18n="footerLinksTitle">روابط سريعة</h4>
+          <ul class="space-y-2 text-sm text-white/75 font-semibold">
+            <li><a href="#home" class="hover:text-brand-teal transition-colors" data-i18n="navHome">الرئيسية</a></li>
+            <li><a href="#pillars" class="hover:text-brand-teal transition-colors" data-i18n="navPillars">لماذا صحتي كير؟</a></li>
+            <li><a href="#menu" class="hover:text-brand-teal transition-colors" data-i18n="navMenu">قائمة المنتجات</a></li>
+            <li><a href="#qr-hub" class="hover:text-brand-teal transition-colors" data-i18n="navQr">بوابة QR</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="font-extrabold text-brand-teal text-base" data-i18n="footerContactTitle">خدمة العملاء والرعاية</h4>
+          <p class="text-sm text-white/75 flex items-center gap-2">
+            <i data-lucide="phone-call" class="w-4 h-4 text-brand-green flex-shrink-0"></i>
+            <span dir="ltr">+201028100880</span>
+          </p>
+          <p class="text-sm text-white/75 flex items-start gap-2">
+            <i data-lucide="clock" class="w-4 h-4 text-brand-teal flex-shrink-0 mt-0.5"></i>
+            <span data-i18n="footerHours">متاحون يومياً من 9 صباحاً حتى 12 منتصف الليل</span>
+          </p>
+          <div class="pt-1">
+            <a href="https://wa.me/201028100880" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-green hover:bg-brand-green/90 text-white font-bold text-sm transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span data-i18n="footerWa">تواصل عبر واتساب</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-white/50 gap-3">
+        <p>© <span id="year">2026</span> Sehety Care (صحتي كير). All Rights Reserved.</p>
+        <p class="font-bold text-brand-teal">ثقة .. رعاية .. حياة أفضل</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cart-overlay" onclick="toggleCartDrawer()" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <aside id="cart-drawer" class="fixed top-0 bottom-0 left-0 w-full max-w-md bg-white z-50 shadow-2xl transform -translate-x-full transition-transform duration-300 flex flex-col" aria-label="سلة الطلبات">
+    <div class="p-6 border-b border-slate-100 flex items-center justify-between bg-brand-ice">
+      <div class="flex items-center gap-2.5">
+        <i data-lucide="shopping-bag" class="w-5 h-5 text-brand-teal"></i>
+        <h3 class="font-extrabold text-brand-navy text-lg" data-i18n="cartTitle">قائمة طلباتك</h3>
+      </div>
+      <button onclick="toggleCartDrawer()" class="p-2 rounded-xl hover:bg-white text-slate-500" aria-label="إغلاق السلة">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+
+    <div class="p-6 border-t border-slate-100 bg-brand-ice/60 space-y-4">
+      <div class="flex items-center justify-between font-extrabold text-brand-navy text-lg">
+        <span data-i18n="cartTotal">الإجمالي التقديري:</span>
+        <span id="cart-total-price">0 ج.م</span>
+      </div>
+      <button onclick="checkoutViaWhatsApp()" class="w-full py-4 px-6 rounded-2xl bg-brand-green hover:bg-brand-green/90 text-white font-extrabold text-base shadow-lg flex items-center justify-center gap-2 transition-all">
+        <i data-lucide="send" class="w-5 h-5"></i>
+        <span data-i18n="cartCheckoutBtn">إتمام الطلب عبر واتساب</span>
+      </button>
+    </div>
+  </aside>
+
+  <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/55 backdrop-blur-sm transition-opacity" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-[2rem] max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 relative">
+      <button onclick="closeQuickView()" class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-brand-ice text-brand-navy shadow-md flex items-center justify-center transition-colors" aria-label="إغلاق المعاينة">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="quickview-content" class="grid grid-cols-1 md:grid-cols-2"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed bottom-6 right-6 z-[60] max-w-[calc(100vw-3rem)] transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-brand-deep text-white px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 border border-brand-teal/40">
+      <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-green"></i>
+      <span id="toast-message" class="text-sm font-bold">تمت الإضافة بنجاح</span>
+    </div>
+  </div>
+
+  <button id="to-top" onclick="scrollToTop()" class="fixed bottom-6 left-6 z-40 w-12 h-12 rounded-2xl bg-brand-navy text-white shadow-xl border border-white/10 flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:bg-brand-teal" aria-label="العودة إلى الأعلى">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+
+  <script>
+    const products = [
+      {
+        id: 1,
+        category: 'devices',
+        nameAr: 'جهاز قياس ضغط الدم الرقمي أومرون',
+        nameEn: 'Omron Digital Blood Pressure Monitor',
+        descAr: 'قياس دقيق للضغط والنبض مع مؤشر لاضطراب ضربات القلب وذاكرة قراءات مزدوجة.',
+        descEn: 'Accurate upper-arm BP & pulse monitor with irregular heartbeat detection.',
+        price: 1450,
+        badgeAr: 'أصلي 100% + ضمان',
+        badgeEn: '100% Authentic',
+        image: 'images/جهاز قياس ضغط الدم الرقمي أومرون.jpg',
+        fallback: 'https://placehold.co/600x450/E6F7F8/003B73?text=Blood+Pressure+Monitor'
+      },
+      {
+        id: 2,
+        category: 'devices',
+        nameAr: 'جهاز قياس نسبة الأكسجين بالدم (Pulse Oximeter)',
+        nameEn: 'Fingertip Pulse Oximeter OLED',
+        descAr: 'شاشة رقمية عالية الوضوح لقياس تشبع الأكسجين SpO2 ومعدل النبض بدقة طبية فورية.',
+        descEn: 'High-contrast OLED display for instant SpO2 and pulse rate tracking.',
+        price: 340,
+        badgeAr: 'سعر عادل',
+        badgeEn: 'Fair Price',
+        image: 'images/جهاز قياس نسبة الأكسجين بالدم (Pulse Oximeter).webp',
+        fallback: 'https://placehold.co/600x450/E6F7F8/003B73?text=Pulse+Oximeter'
+      },
+      {
+        id: 3,
+        category: 'elderly',
+        nameAr: 'وسادة دعم الفقرات القطنية الطبية (Orthopedic)',
+        nameEn: 'Orthopedic Lumbar Support Cushion',
+        descAr: 'فوم طبي عالي الكثافة لتخفيف آلام أسفل الظهر ودعم العمود الفقري أثناء الجلوس الطويل.',
+        descEn: 'High-density memory foam lumbar pillow for spine alignment and lower-back relief.',
+        price: 620,
+        badgeAr: 'راحة طبية فائقة',
+        badgeEn: 'Orthopedic Care',
+        image: 'images/وسادة دعم الفقرات القطنية الطبية (Orthopedic).jpg',
+        fallback: 'https://placehold.co/600x450/F0F9EC/003B73?text=Lumbar+Support'
+      },
+      {
+        id: 4,
+        category: 'respiratory',
+        nameAr: 'جهاز استنشاق البخار الشبكي (Mesh Nebulizer)',
+        nameEn: 'Portable Silent Mesh Nebulizer',
+        descAr: 'تقنية رذاذ دقيقة وهادئة تماماً للأطفال والكبار لعلاج حساسية الصدر وضيق التنفس.',
+        descEn: 'Ultra-quiet micro-mesh nebulizer ideal for kids & adults respiratory therapy.',
+        price: 920,
+        badgeAr: 'توصيل سريع',
+        badgeEn: 'Fast Delivery',
+        image: 'images/جهاز استنشاق البخار الشبكي (Mesh Nebulizer).jpg',
+        fallback: 'https://placehold.co/600x450/E6F7F8/003B73?text=Mesh+Nebulizer'
+      },
+      {
+        id: 5,
+        category: 'devices',
+        nameAr: 'ترمومتر طبي رقمي عن بعد (Infrared)',
+        nameEn: 'Non-Contact Infrared Thermometer',
+        descAr: 'قياس الحرارة خلال ثانية واحدة بدون تلامس مع شاشة مضيئة وتنبيه عند ارتفاع الحرارة.',
+        descEn: '1-second hygienic forehead temperature reading with fever alarm.',
+        price: 550,
+        badgeAr: 'دقة طبية',
+        badgeEn: 'Medical Grade',
+        image: 'images/ترمومتر طبي رقمي عن بعد (Infrared).jpg',
+        fallback: 'https://placehold.co/600x450/E6F7F8/003B73?text=Infrared+Thermometer'
+      },
+      {
+        id: 6,
+        category: 'devices',
+        nameAr: 'جهاز قياس السكر بالدم + 50 شريط اختبار',
+        nameEn: 'Smart Blood Glucose Test Kit + 50 Strips',
+        descAr: 'نتيجة فورية خلال 5 ثوانٍ بأقل عينة دم، مع قلم وخز لطيف وحقيبة حفظ أنيقة.',
+        descEn: 'Fast 5-second test result with minimal blood sample, lancing pen & 50 strips.',
+        price: 680,
+        badgeAr: 'الأكثر طلباً',
+        badgeEn: 'Best Seller',
+        image: 'images/جهاز قياس السكر بالدم + 50 شريط اختبار.jpg',
+        fallback: 'https://placehold.co/600x450/E6F7F8/003B73?text=Blood+Glucose+Kit'
+      },
+      {
+        id: 7,
+        category: 'elderly',
+        nameAr: 'جوارب طبية ضاغطة للدوالي والدورة الدموية',
+        nameEn: 'Medical Graduated Compression Stockings',
+        descAr: 'ضغط طبي متدرج مريح لدعم الدورة الدموية وتقليل تورم القدمين لمرضى السكري وكبار السن.',
+        descEn: 'Graduated medical compression socks to boost circulation and reduce leg fatigue.',
+        price: 390,
+        badgeAr: 'عناية يومية',
+        badgeEn: 'Daily Support',
+        image: 'images/جوارب طبية ضاغطة للدوالي والدورة الدموية.webp',
+        fallback: 'https://placehold.co/600x450/F0F9EC/003B73?text=Compression+Stockings'
+      },
+      {
+        id: 8,
+        category: 'firstaid',
+        nameAr: 'حقيبة الإسعافات الأولية المنزلية المتكاملة',
+        nameEn: 'Complete Home First-Aid Medical Kit',
+        descAr: 'تحتوي على مستلزمات التعقيم، الضمادات المعقمة، المقص الطبي، وأساسيات الطوارئ المنزلية.',
+        descEn: 'All-in-one sterile bandages, antiseptics, medical shears & home emergency essentials.',
+        price: 490,
+        badgeAr: 'أساسي لكل منزل',
+        badgeEn: 'Home Essential',
+        image: 'images/حقيبة الإسعافات الأولية المنزلية المتكاملة.jpg',
+        fallback: 'https://placehold.co/600x450/E6F7F8/003B73?text=First+Aid+Kit'
+      }
+    ];
+
+    const translations = {
+      ar: {
+        ticker12: 'توصيل لجميع المحافظات',
+        ticker13: 'استبدال واسترجاع سهل',
+        ticker14: 'فريق رعاية متخصص',
+        ticker15: 'ضمان استرجاع 14 يوم',
+        ticker16: 'دعم واتساب مباشر',
+        announce: 'توصيل سريع لباب المنزل • منتجات أصلية 100%',
+        navHome: 'الرئيسية',
+        navPillars: 'لماذا صحتي كير؟',
+        navMenu: 'قائمة المنتجات',
+        navQr: 'بوابة QR',
+        navContact: 'تواصل معنا',
+        navQrBtn: 'كود QR',
+        heroBadge: 'ثقة .. رعاية .. حياة أفضل',
+        heroTitle1: 'أكثر من مجرد متجر...',
+        heroTitle2: 'شريكك الموثوق في الرعاية الصحية',
+        heroDesc: 'نوفّر لك ولعائلتك مستلزمات وأجهزة طبية أصلية 100%، مع استشارات واضحة دون أي ضغط، وتوصيل سريع يحترم خصوصية المرضى ومقدمي الرعاية.',
+        heroCtaMenu: 'تصفّح قائمة المنتجات',
+        heroCtaQr: 'امسح كود QR للوصول السريع',
+        stat1Value: '100%',
+        stat1Label: 'منتجات أصلية',
+        stat2Value: '8+',
+        stat2Label: 'أجهزة ومستلزمات',
+        stat3Value: '24/7',
+        stat3Label: 'دعم ومتابعة',
+        cardSub: 'بطاقة الرعاية الرقمية',
+        certBadge: 'شريك موثوق',
+        featuredTag: 'باقة العناية المنزلية المتكاملة',
+        featuredTitle: 'أجهزة قياس دقيقة + متابعة مجانية',
+        featuredDesc: 'توصيل سريع لباب المنزل مع شرح طريقة الاستخدام خطوة بخطوة.',
+        miniQrTitle: 'امسح للوصول الفوري للقائمة',
+        miniQrSub: 'تصفح الأسعار واطلب عبر واتساب',
+        miniQrBtn: 'افتح QR',
+        floatBadge1Title: 'خصوصية وكرامة تامة',
+        floatBadge1Sub: 'تغليف آمن وسري للمرضى',
+        floatBadge2Title: 'توصيل سريع وموثوق',
+        floatBadge2Sub: 'إلى باب منزلك أينما كنت',
+        ticker1: 'منتجات أصلية معتمدة',
+        ticker2: 'أسعار عادلة وشفافة',
+        ticker3: 'خصوصية وكرامة تامة',
+        ticker4: 'توصيل سريع',
+        ticker5: 'دعم بعد الشراء',
+        ticker6: 'استشارة واضحة دون أي ضغط',
+        ticker7: 'تغليف يحافظ على الخصوصية',
+        ticker8: 'متابعة مجانية بعد الشراء',
+        ticker9: 'الدفع عند الاستلام',
+        ticker10: 'ضمان الأصالة والجودة',
+        ticker11: 'خدمة عملاء يومياً 9ص–12م',
+        pillarsTag: 'قيمنا والتزامنا تجاهك',
+        pillarsTitle: 'لماذا يثق بنا المرضى ومقدمو الرعاية؟',
+        pillarsSub: 'ست قيم أساسية نلتزم بها في كل طلب، من أول استشارة حتى ما بعد التوصيل.',
+        p1: 'منتجات أصلية فقط',
+        p1Desc: 'أجهزة ومستلزمات من موردين معتمدين مع ضمان الأصالة.',
+        p2: 'نصائح واضحة دون ضغط',
+        p2Desc: 'نساعدك على الاختيار المناسب بهدوء وشفافية تامة.',
+        p3: 'توصيل سريع',
+        p3Desc: 'تصلك مستلزماتك إلى باب المنزل بأمان وفي الوقت المناسب.',
+        p4: 'أسعار عادلة وشفافة',
+        p4Desc: 'أسعار واضحة بدون مفاجآت أو رسوم خفية.',
+        p5Title: 'احترام خصوصية المرضى ومقدمي الرعاية وكرامتهم',
+        p5Desc: 'تعامل إنساني راقٍ وتغليف يحافظ على الخصوصية',
+        p6: 'دعم بعد الشراء',
+        p6Desc: 'فريقنا معك للإجابة عن استفساراتك بعد استلام طلبك.',
+        ctaTitle: 'تحتاج مساعدة في اختيار الجهاز المناسب؟',
+        ctaDesc: 'فريق الرعاية جاهز للرد على استفساراتك دون أي ضغط.',
+        menuTag: 'القائمة الطبية الذكية',
+        menuTitle: 'قائمة المنتجات والرعاية',
+        menuSubtitle: 'اختر مستلزماتك الطبية بأسعار عادلة وشفافة، وأضفها لطلبك مباشرة.',
+        searchPlaceholder: 'ابحث عن جهاز ضغط، سكر، كمامات...',
+        catAll: 'الكل',
+        catDevices: 'أجهزة القياس المنزلية',
+        catElderly: 'رعاية كبار السن والمرضى',
+        catResp: 'العناية التنفسية',
+        catFirstAid: 'الإسعافات والعناية اليومية',
+        qrTag: 'تجربة رقمية متكاملة',
+        qrTitle: 'امسح كود QR للوصول الفوري لقائمة صحتي كير',
+        qrDesc: 'صمّمنا لك بوابة QR ذكية تتيح لك مشاركة القائمة الطبية مع أفراد عائلتك، أو التواصل المباشر مع الصيدلي المختص، أو حفظ بيانات صحتي كير على هاتفك في ثوانٍ.',
+        qrModeMenu: 'قائمة المنتجات',
+        qrModeMenuSub: 'فتح المنيو الرقمي مباشرة',
+        qrModeWa: 'استشارة واتساب',
+        qrModeWaSub: 'تحدث مع مختص رعاية',
+        qrModeCard: 'حفظ جهة الاتصال',
+        qrModeCardSub: 'إضافة صحتي كير لهاتفك',
+        qrDownload: 'تحميل كود QR كصورة',
+        qrCopy: 'نسخ رابط القائمة',
+        qrCaptionMenu: 'امسح الكود لفتح قائمة المنتجات',
+        qrCaptionWa: 'امسح الكود لبدء محادثة واتساب',
+        qrCaptionCard: 'امسح الكود لحفظ رقم صحتي كير',
+        bandTag: 'رعاية تبدأ بمكالمة',
+        bandTitle: 'جاهزون لخدمتك وخدمة عائلتك',
+        bandDesc: 'اطلب عبر واتساب أو اتصل بنا، وسنساعدك في اختيار المستلزمات المناسبة بأسعار عادلة وخصوصية تامة.',
+        bandCall: 'اتصل بنا الآن',
+        footerAbout: 'أكثر من مجرد متجر... شريكك الموثوق في الرعاية الصحية المنزلية، نلتزم بالمنتجات الأصلية، الأسعار العادلة، واحترام خصوصية كل مريض.',
+        footerLinksTitle: 'روابط سريعة',
+        footerContactTitle: 'خدمة العملاء والرعاية',
+        footerHours: 'متاحون يومياً من 9 صباحاً حتى 12 منتصف الليل',
+        footerWa: 'تواصل عبر واتساب',
+        cartTitle: 'قائمة طلباتك',
+        cartEmpty: 'قائمة طلباتك فارغة حالياً',
+        cartTotal: 'الإجمالي التقديري:',
+        cartCheckoutBtn: 'إتمام الطلب عبر واتساب',
+        addToCart: 'أضف للطلب',
+        quickView: 'معاينة سريعة',
+        currency: 'ج.م'
+      },
+      en: {
+        announce: 'Fast doorstep delivery • 100% authentic products',
+        navHome: 'Home',
+        navPillars: 'Why Sehety Care?',
+        navMenu: 'Product Menu',
+        navQr: 'QR Hub',
+        navContact: 'Contact Us',
+        navQrBtn: 'QR Code',
+        heroBadge: 'Trust .. Care .. Better Life',
+        heroTitle1: 'More Than a Store...',
+        heroTitle2: 'A Health Care Partner',
+        heroDesc: 'We provide 100% authentic medical devices and home healthcare essentials, backed by honest guidance with zero pressure, fair pricing, and fast discreet delivery.',
+        heroCtaMenu: 'Explore Product Menu',
+        heroCtaQr: 'Scan QR for Instant Access',
+        stat1Value: '100%',
+        stat1Label: 'Authentic Products',
+        stat2Value: '8+',
+        stat2Label: 'Devices & Essentials',
+        stat3Value: '24/7',
+        stat3Label: 'Guidance & Support',
+        cardSub: 'Digital Care Card',
+        certBadge: 'Verified Partner',
+        featuredTag: 'Complete Home Care Bundle',
+        featuredTitle: 'Accurate Monitoring + Free Follow-up',
+        featuredDesc: 'Fast doorstep delivery with step-by-step usage guidance.',
+        miniQrTitle: 'Scan for instant menu access',
+        miniQrSub: 'Browse prices and order via WhatsApp',
+        miniQrBtn: 'Open QR',
+        floatBadge1Title: 'Full Privacy & Dignity',
+        floatBadge1Sub: 'Safe, discreet patient packaging',
+        floatBadge2Title: 'Fast & Reliable Delivery',
+        floatBadge2Sub: 'To your doorstep, wherever you are',
+        ticker1: 'Certified Authentic Products',
+        ticker2: 'Fair & Transparent Prices',
+        ticker3: 'Privacy & Dignity',
+        ticker4: 'Fast Delivery',
+        ticker5: 'After-Sales Support',
+        ticker6: 'Clear Advice, Zero Pressure',
+        ticker7: 'Privacy-Preserving Packaging',
+        ticker8: 'Free Post-Purchase Follow-up',
+        ticker9: 'Cash on Delivery',
+        ticker10: 'Authenticity & Quality Guaranteed',
+        ticker11: 'Customer Care Daily 9AM–12AM',
+        pillarsTag: 'Our Core Values',
+        pillarsTitle: 'Why Patients & Caregivers Trust Us',
+        pillarsSub: 'Six core values we uphold in every order, from first consultation to post-delivery.',
+        p1: 'Authentic Products Only',
+        p1Desc: 'Devices and supplies from certified suppliers with authenticity guaranteed.',
+        p2: 'Clear Advice, Zero Pressure',
+        p2Desc: 'We help you choose calmly and with complete transparency.',
+        p3: 'Fast Delivery',
+        p3Desc: 'Your essentials arrive at your doorstep safely and on time.',
+        p4: 'Fair & Transparent Prices',
+        p4Desc: 'Clear pricing with no surprises or hidden fees.',
+        p5Title: 'Respecting Patient & Caregiver Privacy and Dignity',
+        p5Desc: 'Compassionate service with privacy-preserving packaging',
+        p6: 'After-Sales Support',
+        p6Desc: 'Our team is here to answer your questions after you receive your order.',
+        ctaTitle: 'Need help choosing the right device?',
+        ctaDesc: 'Our care team is ready to answer your questions with zero pressure.',
+        menuTag: 'Smart Medical Catalog',
+        menuTitle: 'Care & Medical Menu',
+        menuSubtitle: 'Browse authentic healthcare supplies with fair, transparent prices.',
+        searchPlaceholder: 'Search blood pressure, oximeter, care...',
+        catAll: 'All Items',
+        catDevices: 'Home Diagnostics',
+        catElderly: 'Elderly & Patient Care',
+        catResp: 'Respiratory Care',
+        catFirstAid: 'First Aid & Daily Care',
+        qrTag: 'Seamless Digital Access',
+        qrTitle: 'Scan QR Code for Instant Sehety Care Menu',
+        qrDesc: 'Share our digital medical menu with family members, start an instant WhatsApp care consultation, or save Sehety Care directly to your phone contacts.',
+        qrModeMenu: 'Digital Menu',
+        qrModeMenuSub: 'Open product menu directly',
+        qrModeWa: 'WhatsApp Care',
+        qrModeWaSub: 'Chat with a care specialist',
+        qrModeCard: 'Save Contact',
+        qrModeCardSub: 'Add Sehety Care to phone',
+        qrDownload: 'Download QR Image',
+        qrCopy: 'Copy Menu Link',
+        qrCaptionMenu: 'Scan to open the Digital Menu',
+        qrCaptionWa: 'Scan to start WhatsApp Care chat',
+        qrCaptionCard: 'Scan to save Sehety Care vCard',
+        bandTag: 'Care Starts With a Call',
+        bandTitle: 'Ready to Serve You & Your Family',
+        bandDesc: 'Order via WhatsApp or call us, and we will help you choose the right essentials with fair pricing and complete privacy.',
+        bandCall: 'Call Us Now',
+        footerAbout: 'More than a store... A Health Care Partner committed to 100% authentic medical supplies, fair pricing, and respecting patient privacy.',
+        footerLinksTitle: 'Quick Links',
+        footerContactTitle: 'Customer & Patient Care',
+        footerHours: 'Available Daily: 9:00 AM – 12:00 AM',
+        footerWa: 'Chat on WhatsApp',
+        cartTitle: 'Your Care Order',
+        cartEmpty: 'Your order list is currently empty',
+        cartTotal: 'Estimated Total:',
+        cartCheckoutBtn: 'Complete Order on WhatsApp',
+        addToCart: 'Add to Order',
+        quickView: 'Quick View',
+        currency: 'EGP',
+        ticker12: 'Delivery to All Governorates',
+        ticker13: 'Easy Returns & Exchange',
+        ticker14: 'Specialized Care Team',
+        ticker15: '14-Day Return Guarantee',
+        ticker16: 'Direct WhatsApp Support'
+      }
+    };
+
+    let currentLang = 'ar';
+    let currentCategory = 'all';
+    let cart = [];
+    let currentQrMode = 'menu';
+
+    function refreshIcons() {
+      if (window.lucide && typeof lucide.createIcons === 'function') {
+        lucide.createIcons();
+      }
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('products-grid');
+      if (!grid) return;
+      const searchEl = document.getElementById('menu-search');
+      const searchVal = searchEl ? searchEl.value.toLowerCase().trim() : '';
+      const t = translations[currentLang];
+
+      const filtered = products.filter(item => {
+        const matchesCat = currentCategory === 'all' || item.category === currentCategory;
+        const matchesSearch =
+          item.nameAr.toLowerCase().includes(searchVal) ||
+          item.nameEn.toLowerCase().includes(searchVal) ||
+          item.descAr.toLowerCase().includes(searchVal) ||
+          item.descEn.toLowerCase().includes(searchVal);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full text-center py-14 bg-white rounded-3xl border border-slate-100">
+            <p class="text-slate-500 font-bold">${currentLang === 'ar' ? 'لا توجد منتجات مطابقة لبحثك حالياً' : 'No matching medical products found.'}</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const name = currentLang === 'ar' ? item.nameAr : item.nameEn;
+        const desc = currentLang === 'ar' ? item.descAr : item.descEn;
+        const badge = currentLang === 'ar' ? item.badgeAr : item.badgeEn;
+
+        return `
+          <div class="group bg-white rounded-[1.75rem] p-4 border border-slate-100 hover:border-brand-teal/50 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+            <div>
+              <div onclick="openQuickView(${item.id})" class="relative h-52 rounded-2xl bg-brand-ice mb-4 overflow-hidden cursor-pointer">
+                <img
+                  src="${item.image}"
+                  alt="${name}"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='${item.fallback}';"
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-navy/45 via-transparent to-transparent opacity-70 group-hover:opacity-85 transition-opacity"></div>
+                <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-white/95 backdrop-blur-md text-brand-teal text-[11px] font-extrabold shadow-sm">
+                  ${badge}
+                </span>
+                <span class="absolute bottom-3 left-3 px-3 py-1.5 rounded-full bg-white/95 text-brand-navy text-[11px] font-extrabold shadow-md flex items-center gap-1 opacity-90 group-hover:bg-brand-teal group-hover:text-white transition-all">
+                  <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                  <span>${t.quickView}</span>
+                </span>
+              </div>
+
+              <h3 onclick="openQuickView(${item.id})" class="font-extrabold text-brand-navy text-base leading-snug mb-2 group-hover:text-brand-teal transition-colors cursor-pointer">
+                ${name}
+              </h3>
+              <p class="text-xs text-slate-500 leading-relaxed mb-4 line-clamp-2">
+                ${desc}
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+              <div>
+                <span class="text-lg font-black text-brand-navy">${item.price}</span>
+                <span class="text-xs font-bold text-slate-400 mr-1">${t.currency}</span>
+              </div>
+              <button onclick="addToCart(${item.id})" class="px-4 py-2.5 rounded-full bg-brand-navy hover:bg-brand-teal text-white font-bold text-xs flex items-center gap-1.5 transition-all shadow-sm hover:shadow-md active:scale-95">
+                <i data-lucide="plus" class="w-4 h-4"></i>
+                <span>${t.addToCart}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      refreshIcons();
+    }
+
+    function openQuickView(productId) {
+      const item = products.find(p => p.id === productId);
+      if (!item) return;
+
+      const modal = document.getElementById('quickview-modal');
+      const content = document.getElementById('quickview-content');
+      const t = translations[currentLang];
+      const name = currentLang === 'ar' ? item.nameAr : item.nameEn;
+      const desc = currentLang === 'ar' ? item.descAr : item.descEn;
+      const badge = currentLang === 'ar' ? item.badgeAr : item.badgeEn;
+
+      content.innerHTML = `
+        <div class="relative h-64 md:h-full bg-brand-ice overflow-hidden">
+          <img src="${item.image}" alt="${name}" onerror="this.onerror=null; this.src='${item.fallback}';" class="w-full h-full object-cover" />
+          <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-white/95 text-brand-teal text-xs font-extrabold shadow-sm">${badge}</span>
+        </div>
+        <div class="p-6 sm:p-8 flex flex-col justify-between space-y-5">
+          <div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-teal mb-2">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              <span>${t.certBadge}</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-black text-brand-navy mb-3 leading-snug">${name}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">${desc}</p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 space-y-4">
+            <div class="flex items-baseline justify-between">
+              <span class="text-xs font-bold text-slate-400">${currentLang === 'ar' ? 'السعر الشفاف:' : 'Transparent Price:'}</span>
+              <div>
+                <span class="text-2xl font-black text-brand-navy">${item.price}</span>
+                <span class="text-xs font-bold text-brand-teal mr-1">${t.currency}</span>
+              </div>
+            </div>
+            <button onclick="addToCart(${item.id}); closeQuickView();" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-brand-navy to-brand-teal text-white font-extrabold text-sm shadow-glow-teal hover:opacity-95 transition-all flex items-center justify-center gap-2">
+              <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+              <span>${t.addToCart}</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      refreshIcons();
+    }
+
+    function closeQuickView() {
+      const modal = document.getElementById('quickview-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function setCategory(cat) {
+      currentCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.classList.remove('bg-brand-navy', 'text-white', 'bg-white', 'text-slate-600');
+        if (btn.dataset.cat === cat) {
+          btn.classList.add('bg-brand-navy', 'text-white');
+        } else {
+          btn.classList.add('bg-white', 'text-slate-600');
+        }
+      });
+      renderProducts();
+    }
+
+    function addToCart(productId) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+
+      const existing = cart.find(c => c.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, qty: 1 });
+      }
+      updateCartUI();
+      showToast(currentLang === 'ar' ? `تمت إضافة "${product.nameAr}" للطلب` : `Added "${product.nameEn}" to order`);
+    }
+
+    function changeQty(productId, delta) {
+      const idx = cart.findIndex(c => c.id === productId);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const t = translations[currentLang];
+
+      const badgeEl = document.getElementById('cart-badge');
+      const totalEl = document.getElementById('cart-total-price');
+      const cartContainer = document.getElementById('cart-items');
+      if (badgeEl) badgeEl.textContent = totalQty;
+      if (totalEl) totalEl.textContent = `${totalPrice} ${t.currency}`;
+      if (!cartContainer) return;
+
+      if (cart.length === 0) {
+        cartContainer.innerHTML = `
+          <div class="text-center py-16 text-slate-400">
+            <i data-lucide="shopping-bag" class="w-12 h-12 mx-auto mb-3 opacity-40"></i>
+            <p class="font-bold text-sm">${t.cartEmpty}</p>
+          </div>
+        `;
+      } else {
+        cartContainer.innerHTML = cart.map(item => `
+          <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-brand-ice/70 border border-slate-100">
+            <div class="flex-1">
+              <h4 class="font-extrabold text-brand-navy text-sm">${currentLang === 'ar' ? item.nameAr : item.nameEn}</h4>
+              <span class="text-xs font-bold text-brand-teal">${item.price * item.qty} ${t.currency}</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white rounded-xl p-1 border border-slate-200">
+              <button onclick="changeQty(${item.id}, -1)" class="w-7 h-7 rounded-lg hover:bg-slate-100 font-bold text-brand-navy">-</button>
+              <span class="text-xs font-extrabold w-5 text-center">${item.qty}</span>
+              <button onclick="changeQty(${item.id}, 1)" class="w-7 h-7 rounded-lg hover:bg-slate-100 font-bold text-brand-navy">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+      refreshIcons();
+    }
+
+    function toggleCartDrawer() {
+      const drawer = document.getElementById('cart-drawer');
+      const overlay = document.getElementById('cart-overlay');
+      if (!drawer || !overlay) return;
+      const isClosed = drawer.classList.contains('-translate-x-full');
+
+      if (isClosed) {
+        drawer.classList.remove('-translate-x-full');
+        overlay.classList.remove('hidden');
+      } else {
+        drawer.classList.add('-translate-x-full');
+        overlay.classList.add('hidden');
+      }
+    }
+
+    function checkoutViaWhatsApp() {
+      if (cart.length === 0) {
+        showToast(currentLang === 'ar' ? 'يرجى إضافة منتج واحد على الأقل' : 'Please add at least one item');
+        return;
+      }
+      const lines = cart.map(item => `- ${item.nameAr} (${item.qty}x) = ${item.price * item.qty} ج.م`);
+      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const message = encodeURIComponent(`مرحباً صحتي كير (Sehety Care)، أرغب في طلب المستلزمات التالية:\n\n${lines.join('\n')}\n\nالإجمالي التقديري: ${total} ج.م`);
+      window.open(`https://wa.me/201028100880?text=${message}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function renderQrCode(mode) {
+      const container = document.getElementById('qrcode-container');
+      if (!container) return;
+      container.innerHTML = '';
+
+      const baseUrl = window.location.href.split('#')[0];
+      let qrPayload = `${baseUrl}#menu`;
+
+      if (mode === 'whatsapp') {
+        qrPayload = 'https://wa.me/201028100880?text=' + encodeURIComponent('مرحباً صحتي كير، أحتاج استشارة طبية حول مستلزمات الرعاية');
+      } else if (mode === 'vcard') {
+        qrPayload = 'BEGIN:VCARD\nVERSION:3.0\nN:Care;Sehety;;;\nFN:Sehety Care\nORG:Sehety Care\nTITLE:Home Health Care\nTEL;TYPE=CELL:+201028100880\nNOTE:Your Health, Our Care\nEND:VCARD';
+      }
+
+      if (typeof QRCode === 'undefined') {
+        container.innerHTML = '<p class="text-[11px] text-slate-500 text-center px-2">QR Code unavailable offline</p>';
+        return;
+      }
+
+      const levels = [QRCode.CorrectLevel.H, QRCode.CorrectLevel.M, QRCode.CorrectLevel.L];
+      let rendered = false;
+
+      for (let i = 0; i < levels.length && !rendered; i++) {
+        try {
+          container.innerHTML = '';
+          new QRCode(container, {
+            text: qrPayload,
+            width: 160,
+            height: 160,
+            colorDark: '#003B73',
+            colorLight: '#FFFFFF',
+            correctLevel: levels[i]
+          });
+          rendered = true;
+        } catch (err) {
+          rendered = false;
+        }
+      }
+
+      if (!rendered) {
+        container.innerHTML = '<p class="text-[11px] text-slate-500 text-center px-2">QR Code could not be generated</p>';
+      }
+    }
+
+    function switchQrMode(mode) {
+      currentQrMode = mode;
+      document.querySelectorAll('.qr-mode-btn').forEach(btn => {
+        btn.classList.remove('border-brand-teal', 'border-transparent', 'bg-white', 'bg-white/70', 'shadow-sm');
+        btn.classList.add('border-transparent', 'bg-white/70');
+      });
+
+      const activeBtn = document.getElementById(`qr-tab-${mode}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('border-transparent', 'bg-white/70');
+        activeBtn.classList.add('border-brand-teal', 'bg-white', 'shadow-sm');
+      }
+
+      const captionEl = document.getElementById('qr-caption');
+      const t = translations[currentLang];
+      if (captionEl) {
+        if (mode === 'menu') captionEl.textContent = t.qrCaptionMenu;
+        if (mode === 'whatsapp') captionEl.textContent = t.qrCaptionWa;
+        if (mode === 'vcard') captionEl.textContent = t.qrCaptionCard;
+      }
+
+      renderQrCode(mode);
+    }
+
+    function downloadQrPng() {
+      const canvas = document.querySelector('#qrcode-container canvas');
+      if (!canvas) return;
+      const link = document.createElement('a');
+      link.download = `Sehety-Care-QR-${currentQrMode}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast(currentLang === 'ar' ? 'تم تحميل صورة كود QR بنجاح' : 'QR Code image downloaded');
+    }
+
+    function copyShareLink() {
+      const url = `${window.location.href.split('#')[0]}#menu`;
+      const okMsg = currentLang === 'ar' ? 'تم نسخ رابط قائمة صحتي كير' : 'Sehety Care Menu link copied';
+      const errMsg = currentLang === 'ar' ? 'تعذّر نسخ الرابط، يرجى نسخه يدوياً' : 'Could not copy the link, please copy it manually';
+
+      const fallbackCopy = (text) => {
+        try {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = text;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.top = '-9999px';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          tempInput.setSelectionRange(0, text.length);
+          const ok = document.execCommand('copy');
+          document.body.removeChild(tempInput);
+          showToast(ok ? okMsg : errMsg);
+        } catch (e) {
+          showToast(errMsg);
+        }
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(() => showToast(okMsg)).catch(() => fallbackCopy(url));
+      } else {
+        fallbackCopy(url);
+      }
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      const htmlEl = document.documentElement;
+      htmlEl.lang = currentLang;
+      htmlEl.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+
+      const label = document.getElementById('lang-label');
+      if (label) label.textContent = currentLang === 'ar' ? 'EN' : 'عربي';
+
+      const t = translations[currentLang];
+      const searchEl = document.getElementById('menu-search');
+      if (searchEl) searchEl.placeholder = t.searchPlaceholder;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (t[key]) el.textContent = t[key];
+      });
+
+      switchQrMode(currentQrMode);
+      renderProducts();
+      updateCartUI();
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      if (!menu) return;
+      const isNowHidden = menu.classList.toggle('hidden');
+      const btn = document.getElementById('mobile-menu-btn');
+      if (btn) btn.setAttribute('aria-expanded', String(!isNowHidden));
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      if (!toast || !toastMsg) return;
+      toastMsg.textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 2800);
+    }
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateScrollUi() {
+      const pill = document.getElementById('navbar-pill');
+      const inner = document.getElementById('navbar-inner');
+      const progress = document.getElementById('scroll-progress');
+      const toTop = document.getElementById('to-top');
+      const doc = document.documentElement;
+
+      if (pill && inner) {
+        if (doc.scrollTop > 30) {
+          pill.classList.add('bg-white/95', 'shadow-xl');
+          pill.classList.remove('bg-white/80');
+          inner.classList.remove('h-[74px]');
+          inner.classList.add('h-[64px]');
+        } else {
+          pill.classList.remove('bg-white/95', 'shadow-xl');
+          pill.classList.add('bg-white/80');
+          inner.classList.add('h-[74px]');
+          inner.classList.remove('h-[64px]');
+        }
+      }
+
+      const max = doc.scrollHeight - doc.clientHeight;
+      const ratio = max > 0 ? Math.min(doc.scrollTop / max, 1) : 0;
+      if (progress) progress.style.transform = `scaleX(${ratio})`;
+
+      if (toTop) {
+        if (doc.scrollTop > 520) {
+          toTop.classList.remove('opacity-0', 'pointer-events-none');
+        } else {
+          toTop.classList.add('opacity-0', 'pointer-events-none');
+        }
+      }
+    }
+
+    function initReveal() {
+      const els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(el => io.observe(el));
+    }
+
+    window.addEventListener('scroll', updateScrollUi, { passive: true });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeQuickView();
+        const drawer = document.getElementById('cart-drawer');
+        if (drawer && !drawer.classList.contains('-translate-x-full')) toggleCartDrawer();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      refreshIcons();
+      renderProducts();
+      updateCartUI();
+      renderQrCode('menu');
+      updateScrollUi();
+      initReveal();
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
